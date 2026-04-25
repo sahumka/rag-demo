@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+*.gguf
+faiss_index*
+
+*.log
+How to Run.txt
+app.py
